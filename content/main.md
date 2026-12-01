@@ -6,7 +6,7 @@ This website is intentionally plain markdown. No cards, no animations, no market
 
 ## Who this is about
 
-Luca is an AI Solutions Engineer at dmTECH Deutschland with a completed M.Sc. in Artificial Intelligence & Robotics from the University of Technology Nuremberg (UTN). His master's thesis, submitted in September 2026, covered low-latency speech-to-speech voice agents. Right now he is focused on AI solutions engineering, agentic AI, agent harnesses, voice AI, AI-first development and automation at work.
+Luca is an AI Solutions Engineer at dmTECH Deutschland and CTO and co-founder of BauKollege, an AI platform for construction and trades funded by an EXIST founder stipend for 2027. He holds an M.Sc. in Artificial Intelligence & Robotics from the University of Technology Nuremberg (UTN). His master's thesis, submitted in September 2026, covered low-latency speech-to-speech voice agents. Right now he is focused on BauKollege, AI solutions engineering, agentic AI, agent harnesses, voice AI, AI-first development and automation at work.
 
 He works where AI ideas become working systems: intelligent agents, voice assistants, computer vision experiments, LLM tools, AI-first development workflows, robotics software, embedded intelligence, retrieval systems, and automations that remove friction from real workflows.
 
@@ -27,6 +27,8 @@ The important thing is not only that he knows AI tools. The important thing is t
 ## Background
 
 At dmTECH, Luca works as AI Solutions Engineer (full time, hybrid, since November 2026). He evaluates state-of-the-art AI and computer vision technologies, builds proof-of-concept systems, and turns the results into systems that work in production. He joined dmTECH as an AI research working student in October 2024.
+
+At BauKollege (since April 2026), Luca is CTO and co-founder. He leads all technology: the product architecture, the AI agent platform and its assistant Bob, who works hands-free on construction sites. An MVP is in use with a pilot customer. BauKollege received an EXIST founder stipend for 2027 through FAU Erlangen-Nürnberg, and because of this funding Luca will focus full time on BauKollege from January 2027.
 
 At UTN, he completed his M.Sc. in Artificial Intelligence & Robotics (October 2024 to September 2026) with focus on deep learning, applied mathematics, autonomous systems, embedded intelligence, and the integration of AI into physical systems.
 

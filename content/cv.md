@@ -10,13 +10,24 @@
 
 ## Profile
 
-AI Solutions Engineer at dmTECH Deutschland with a completed M.Sc. in Artificial Intelligence & Robotics, building practical intelligent systems. Currently focused on AI solutions engineering, AI-first development, agentic AI, voice AI, and automation at work. Focused on intelligent agents, multi-turn speech systems, computer vision, LLM tools, RAG, embedded intelligence, robotics software, and prototypes that prove whether an idea works in real use.
+AI Solutions Engineer at dmTECH Deutschland, CTO and co-founder of BauKollege, with a completed M.Sc. in Artificial Intelligence & Robotics, building practical intelligent systems. Currently focused on BauKollege, AI solutions engineering, AI-first development, agentic AI, voice AI, and automation at work. Focused on intelligent agents, multi-turn speech systems, computer vision, LLM tools, RAG, embedded intelligence, robotics software, and prototypes that prove whether an idea works in real use.
 
 Expert in using AI effectively for development: Claude Code, Codex-style coding agents, AI-first dev workflows, skills, hooks, agentic harnesses, tool calls, context-window management, token-efficient workflows, prompt/context design, and practical LLM workflows. Builds complex and safe agent harness systems for efficient context-window and token usage during complex tasks.
 
 Strong at designing the structure around AI applications: choosing which model handles each task, deciding when tools should be used, coordinating agents, exposing files and project data to assistants, storing intermediate evidence, keeping systems responsive during complex work, and reviewing outputs before they reach users.
 
 ## Experience
+
+### CTO and Co-Founder
+
+BauKollege (self-employed, remote, Nuremberg)  
+Apr 2026 - Present
+
+- Co-founded BauKollege, an AI platform for construction and trades. Lead all technology.
+- Built the assistant agent Bob: works hands-free on site and helps with questions, documentation, sign-offs and tasks.
+- Designed the agent harness and architecture. Every action has its own actor, identity and immutable log entry, so people and agents stay distinguishable.
+- MVP in use with a pilot customer.
+- Received the EXIST founder stipend for 2027 (FAU Erlangen-Nürnberg). Because of this funding, will focus full time on BauKollege from January 2027.
 
 ### AI Solutions Engineer
 
@@ -102,7 +113,7 @@ Model routing, agent-tool interfaces, project knowledge systems, evidence storag
 
 ### Systems and tools
 
-Linux, Debian, .NET, Git, Azure, Agile / Scrum
+Linux, Debian, .NET, Git, Azure, Next.js, TypeScript, Supabase, PostgreSQL, Agile / Scrum
 
 ## Certifications and awards
 

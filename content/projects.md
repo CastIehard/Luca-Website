@@ -6,13 +6,15 @@ This page collects Luca's project work and the concrete evidence around it: ship
 
 ## BauKollege
 
-- Context: AI-first construction software platform, ongoing startup/product project
-- Role: Co-founder and technical product builder
+- Context: AI-first construction software platform, startup since April 2026, EXIST-funded for 2027
+- Role: CTO and co-founder
 - Tags: AI agents, agent harnesses, capability architecture, RAG, retrieval, embeddings, vector search, Supabase, pgvector, Next.js, TypeScript, Vercel AI SDK, tool calling, citations, multimodal project knowledge
 
 BauKollege is an AI-first platform for construction and trade teams. The product connects project knowledge, documents, tasks, employees, documentation, photos, reports, signoffs, and team information in one system, with an AI assistant as the main interface for accessing and working with that data. The goal is not to build a generic chatbot, but an assistant that understands the structure and context of real construction projects.
 
-Luca is working on the technical architecture, product model, and AI system behind the platform. A central part of the work is the design of an agent harness: the control layer between the user, the language model, BauKollege's application data, and the available tools. The harness decides which capabilities and tools are available, builds the model context, enforces policies, manages tool execution, and keeps responses grounded in project data.
+Luca is CTO and co-founder. The assistant agent is called Bob: it works hands-free on site and helps with questions, documentation, sign-offs and tasks. An MVP is in use with a pilot customer. BauKollege received an EXIST founder stipend for 2027 through FAU Erlangen-Nürnberg, and because of this funding Luca will focus full time on BauKollege from January 2027.
+
+As CTO, Luca leads the technical architecture, product model, and AI system behind the platform. A central part of the work is the design of an agent harness: the control layer between the user, the language model, BauKollege's application data, and the available tools. The harness decides which capabilities and tools are available, builds the model context, enforces policies, manages tool execution, and keeps responses grounded in project data.
 
 The broader system includes tool calling, capability routing, context-window management, retrieval profiles, embedding versioning, agent-run persistence, approval policies, and provider-neutral model routing through the Vercel AI SDK. The architecture is designed so that stronger BauKollege-specific capabilities can later be added on top of the generic retrieval foundation, including document checks, project reviews, reporting, task planning, and construction-specific workflows.
 

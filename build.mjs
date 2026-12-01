@@ -13,10 +13,26 @@ const escapeHtml = (value) =>
     .replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;');
 
-const titleFromFile = (fileName) => {
-  if (fileName === 'main.md') return 'AGENTS.md';
-  return fileName;
+const pageMeta = {
+  'main.md': {
+    title: 'Luca Burghard – AI Engineer & CTO | Portfolio',
+    description: 'Luca Burghard: AI Solutions Engineer at dmTECH and CTO and co-founder of BauKollege. Agentic AI, voice AI, AI-first development. CV, projects, contact.',
+  },
+  'cv.md': {
+    title: 'Luca Burghard – Lebenslauf (CV)',
+    description: 'Lebenslauf (CV) of Luca Burghard: AI Solutions Engineer, CTO and co-founder of BauKollege, M.Sc. Artificial Intelligence & Robotics.',
+  },
+  'projects.md': {
+    title: 'Luca Burghard – Projekte',
+    description: 'Projekte von Luca Burghard: BauKollege (AI platform for construction), Magic Buggy (robotics), agentic speech systems.',
+  },
+  'skill.md': {
+    title: 'Luca Burghard – Research Skill für KI-Agents',
+    description: 'Research skill for agents and humans: how to find accurate information about Luca Burghard.',
+  },
 };
+
+const metaFromFile = (fileName) => pageMeta[fileName] ?? { title: fileName, description: '' };
 
 const slugFromFile = (fileName) => fileName.replace(/\.md$/i, '');
 
@@ -36,12 +52,13 @@ const splitFrontmatter = (markdown) => {
   };
 };
 
-const htmlFromParts = ({ frontmatter, menuItems, body, title }) => `<!doctype html>
+const htmlFromParts = ({ frontmatter, menuItems, body, title, description }) => `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escapeHtml(title)}</title>
+<meta name="description" content="${escapeHtml(description)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
 html { color-scheme: dark; }
@@ -100,7 +117,7 @@ for (const fileName of files) {
       frontmatter,
       menuItems,
       body,
-      title: 'AGENTS.md',
+      ...metaFromFile(fileName),
     }));
     continue;
   }
@@ -113,7 +130,7 @@ for (const fileName of files) {
     frontmatter,
     menuItems,
     body,
-    title: titleFromFile(fileName),
+    ...metaFromFile(fileName),
   }));
   await writeFile(path.join(outputDir, fileName), markdown);
 }
